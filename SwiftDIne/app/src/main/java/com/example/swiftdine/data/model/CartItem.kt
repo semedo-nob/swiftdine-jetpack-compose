@@ -1,0 +1,15 @@
+package com.example.swiftdine.data.model
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "cart_items")
+data class CartItem(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val userId: String,
+    val menuItemId: String,
+    val restaurantId: String,
+    val name: String,
+    val price: Double,
+    val quantity: Int
+)
